@@ -12,10 +12,17 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="HS TEST" />
   <title>Happy Statistics TEST</title>
-  <script type="module" crossorigin src="/Happy-Statistics-Test-Deploy/assets/index-dnEOaoJ3.js"></script>
-  <link rel="stylesheet" crossorigin href="/Happy-Statistics-Test-Deploy/assets/index-3dAOd86o.css">
+  <script type="module" crossorigin src="/Happy-Statistics-Test-Deploy/assets/index-BNLzsgQg.js"></script>
+  <link rel="stylesheet" crossorigin href="/Happy-Statistics-Test-Deploy/assets/index-xzPaNMzm.css">
 </head>
 <body>
   <div id="root"></div>
+  <!-- Phones are portrait only. Android locks it (src/main.tsx); iPhone can't
+       be locked from a web app, so a sideways phone shows this instead. -->
+  <div class="rotate-note" aria-live="polite">
+    <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+    <strong>Turn your phone upright</strong>
+    <span>Happy Statistics works in portrait.</span>
+  </div>
 </body>
 </html>
